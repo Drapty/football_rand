@@ -141,5 +141,7 @@ class random:
     teams_list.sort(key=lambda x: (x.points, x.goals_scored - x.goals_conceded), reverse=True)
 
     for place,team in enumerate(teams_list,start=1):
-        print(f"{place}, {team.team_name} - Points: {team.points} - Games won: {team.wins} - Games drawn: {team.draws} - Games lost: {team.losses} - Goals scored: {team.goals_scored} - Goals conceded: {team.goals_conceded} - Matches played: {team.matches}")
+        print(f"{place}, {team.team_name} - Points: {team.points} "
+            f"- Games won: {team.wins} - Games drawn: {team.draws} - Games lost: {team.losses} - Goals scored: "
+              f"{team.goals_scored} - Goals conceded: {team.goals_conceded} - Matches played: {team.matches}")
         

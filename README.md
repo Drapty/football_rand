@@ -13,12 +13,20 @@ A simple Python project that simulates a football league season using random mat
 ## Files
 
 - `League_board.py` - Contains the `League`, `Team`, `Player`, and `Match` classes.
-- `Random.py` - Main script that selects a league, reads the JSON file, simulates matches, and prints the leaderboard.
+- `Random.py` - Original simulation script that runs a random league season.
+- `app_ui.py` - Graphical user interface for selecting a league and running the simulation.
 - `json.json` - League and team data used as input for the simulation.
 
 ## Requirements
 
 - Python 3.x
+- `PyQt5` for the GUI version
+
+Install PyQt5 with:
+
+```bash
+pip install PyQt5
+```
 
 ## How to run
 
